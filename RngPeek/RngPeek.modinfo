@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- RngPeek: shows the next goody-hut reward and the next Great Person per class predicted from the game RNG seed.
+     Structure follows the installed OverflowBugFix (InGameActions, ImportFiles for included Lua) and the user's
+     Button mod (gameplay script + UI context bridged by ExposedMembers).  No database changes besides text. -->
+<Mod id="9eeaac4a-f350-4f4a-ade5-b28819bcfdf8" version="1">
+  <Properties>
+    <Name>LOC_RNGPEEK_MOD_NAME</Name>
+    <Description>LOC_RNGPEEK_MOD_DESCRIPTION</Description>
+    <Teaser>LOC_RNGPEEK_MOD_TEASER</Teaser>
+    <Authors>bingyang1132</Authors>
+    <AffectsSavedGames>0</AffectsSavedGames>
+    <SupportsMultiplayer>0</SupportsMultiplayer>
+    <CompatibleVersions>1.2,2.0</CompatibleVersions>
+  </Properties>
+  <LocalizedText>
+    <Text id="LOC_RNGPEEK_MOD_NAME">
+      <en_US>RngPeek - Pick Your Next Great Person</en_US>
+      <zh_Hans_CN>RngPeek 伟人与村庄随机数预览</zh_Hans_CN>
+    </Text>
+    <Text id="LOC_RNGPEEK_MOD_DESCRIPTION">
+      <en_US>Saves the time spent save-scumming for great people. Shows who replaces each great person when the current one is recruited, lets you pick the successor you want from a pull-down (the mod burns random numbers until it comes up), and shows the reward the selected unit would get from a tribal village. Single-player, Gathering Storm ruleset. Lua only, no DLL.</en_US>
+      <zh_Hans_CN>省去手动SL调伟人顺序的时间。显示每类伟人被招募后的继任者，可在下拉菜单里直接选想要的继任者（模组自动消耗随机数直到轮到他），并显示选中单位踩村会得到的奖励。仅限单人、风云变幻规则。纯Lua，无DLL。</zh_Hans_CN>
+    </Text>
+    <Text id="LOC_RNGPEEK_MOD_TEASER">
+      <en_US>Pick the next great person; preview village rewards.</en_US>
+      <zh_Hans_CN>选择下一位伟人，预览村庄奖励。</zh_Hans_CN>
+    </Text>
+  </LocalizedText>
+  <ActionCriteria>
+    <Criteria id="RngPeek_Expansion2">
+      <RuleSetInUse>RULESET_EXPANSION_2</RuleSetInUse>
+    </Criteria>
+  </ActionCriteria>
+  <InGameActions>
+    <ImportFiles id="RngPeek_Imports" criteria="RngPeek_Expansion2">
+      <Properties><LoadOrder>200000</LoadOrder></Properties>
+      <File>RngPeek_Core.lua</File>
+      <File>RngPeek_UI.lua</File>
+    </ImportFiles>
+    <AddGameplayScripts id="RngPeek_Gameplay" criteria="RngPeek_Expansion2">
+      <Properties><LoadOrder>200000</LoadOrder></Properties>
+      <File>RngPeek_Gameplay.lua</File>
+    </AddGameplayScripts>
+    <AddUserInterfaces id="RngPeek_UI" criteria="RngPeek_Expansion2">
+      <Properties>
+        <Context>InGame</Context>
+        <LoadOrder>200000</LoadOrder>
+      </Properties>
+      <File>RngPeek_UI.xml</File>
+    </AddUserInterfaces>
+    <UpdateText id="RngPeek_Text" criteria="RngPeek_Expansion2">
+      <Properties><LoadOrder>200000</LoadOrder></Properties>
+      <File>RngPeek_Text.xml</File>
+    </UpdateText>
+  </InGameActions>
+  <Files>
+    <File>RngPeek_Core.lua</File>
+    <File>RngPeek_Gameplay.lua</File>
+    <File>RngPeek_UI.lua</File>
+    <File>RngPeek_UI.xml</File>
+    <File>RngPeek_Text.xml</File>
+  </Files>
+</Mod>

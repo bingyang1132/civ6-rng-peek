@@ -1,0 +1,618 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- RngPeek text (UpdateText). Row/Tag/Language format as in the Button mod. -->
+<GameData>
+	<LocalizedText>
+		<Row Tag="LOC_RNGPEEK_LAUNCHER_TT" Language="en_US">
+			<Text>RngPeek: RNG preview panel</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_LAUNCHER_TT" Language="zh_Hans_CN">
+			<Text>RngPeek：随机数预览面板</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_TITLE" Language="en_US">
+			<Text>RngPeek</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_TITLE" Language="zh_Hans_CN">
+			<Text>RngPeek 随机数预览</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_REFRESH" Language="en_US">
+			<Text>Refresh</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_REFRESH" Language="zh_Hans_CN">
+			<Text>刷新</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_MOVE_TT" Language="en_US">
+			<Text>Move the panel</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_MOVE_TT" Language="zh_Hans_CN">
+			<Text>移动面板</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SIDE_TT" Language="en_US">
+			<Text>Move the panel to the other side of the screen</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SIDE_TT" Language="zh_Hans_CN">
+			<Text>把面板移到屏幕另一侧</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_VILLAGE" Language="en_US">
+			<Text>Tribal village</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_VILLAGE" Language="zh_Hans_CN">
+			<Text>部落村庄</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_VILLAGE_SHORT" Language="en_US">
+			<Text>village</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_VILLAGE_SHORT" Language="zh_Hans_CN">
+			<Text>村庄</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GP" Language="en_US">
+			<Text>Great People (successor if the current one is claimed now)</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GP" Language="zh_Hans_CN">
+			<Text>伟人（若当前伟人此刻被招募，下一位继任者）</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_BURN" Language="en_US">
+			<Text>Burn random numbers</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_BURN" Language="zh_Hans_CN">
+			<Text>消耗随机数</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_BURN1" Language="en_US">
+			<Text>Burn 1</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_BURN1" Language="zh_Hans_CN">
+			<Text>消耗1个</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_BURNK" Language="en_US">
+			<Text>Burn k</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_BURNK" Language="zh_Hans_CN">
+			<Text>消耗k个</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_BURN_TT" Language="en_US">
+			<Text>Calls Game.GetRandNum in the gameplay context: this changes the game's random stream.</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_BURN_TT" Language="zh_Hans_CN">
+			<Text>在游戏逻辑环境中调用Game.GetRandNum：会改变本局的随机数序列。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_BURNED" Language="en_US">
+			<Text>burned</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_BURNED" Language="zh_Hans_CN">
+			<Text>已消耗</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_COUNTS" Language="en_US">
+			<Text>Villages received per type (this player)</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_COUNTS" Language="zh_Hans_CN">
+			<Text>各类型已获得村庄次数（本玩家）</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_COUNTS_HINT" Language="en_US">
+			<Text>Counted by the mod from the moment it is active and saved with the game. For a game started without the mod, enter the real counts here: each receipt halves that type's weight.</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_COUNTS_HINT" Language="zh_Hans_CN">
+			<Text>从模组启用起由模组自动计数并随存档保存。若本局开始时未启用模组，请在此手动填写实际次数：每获得一次，该类型权重减半。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SETTINGS" Language="en_US">
+			<Text>Settings</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SETTINGS" Language="zh_Hans_CN">
+			<Text>设置</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_ORDER" Language="en_US">
+			<Text>Order</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_ORDER" Language="zh_Hans_CN">
+			<Text>顺序</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_ORDER_INDEX" Language="en_US">
+			<Text>index</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_ORDER_INDEX" Language="zh_Hans_CN">
+			<Text>索引</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_ORDER_PK" Language="en_US">
+			<Text>primary key</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_ORDER_PK" Language="zh_Hans_CN">
+			<Text>主键</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_ORDER_TT" Language="en_US">
+			<Text>Row order of GoodyHuts / sub-types / Great Person individuals (INFERRED: index order is the default).</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_ORDER_TT" Language="zh_Hans_CN">
+			<Text>村庄类型/子类型/伟人个体的行顺序（推断项：默认按索引顺序）。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_LOOKAHEAD" Language="en_US">
+			<Text>look-ahead N</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_LOOKAHEAD" Language="zh_Hans_CN">
+			<Text>预览步数N</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_LOOKAHEAD_TITLE" Language="en_US">
+			<Text>after k burned numbers</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_LOOKAHEAD_TITLE" Language="zh_Hans_CN">
+			<Text>消耗k个随机数之后</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_LOG" Language="en_US">
+			<Text>Validation log (also written to Lua.log as RNGPEEK| lines)</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_LOG" Language="zh_Hans_CN">
+			<Text>验证日志（同时以RNGPEEK|开头写入Lua.log）</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_LOG_EMPTY" Language="en_US">
+			<Text>(no events yet)</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_LOG_EMPTY" Language="zh_Hans_CN">
+			<Text>（尚无事件）</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_NONE" Language="en_US">
+			<Text>none</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_NONE" Language="zh_Hans_CN">
+			<Text>无</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_NONE_AVAILABLE" Language="en_US">
+			<Text>none available</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_NONE_AVAILABLE" Language="zh_Hans_CN">
+			<Text>暂无可用</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_CAPPED" Language="en_US">
+			<Text>(no successor: cap reached or pool empty, no draw)</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_CAPPED" Language="zh_Hans_CN">
+			<Text>（无继任者：已达上限或候选为空，不消耗随机数）</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_NO_CANDIDATES" Language="en_US">
+			<Text>no valid reward (no draw)</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_NO_CANDIDATES" Language="zh_Hans_CN">
+			<Text>无有效奖励（不消耗随机数）</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_NEXT" Language="en_US">
+			<Text>next</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_NEXT" Language="zh_Hans_CN">
+			<Text>下一个</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_TYPES" Language="en_US">
+			<Text>types</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_TYPES" Language="zh_Hans_CN">
+			<Text>类型</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_OBSERVER" Language="en_US">
+			<Text>No local player (observer): only the seed is shown.</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_OBSERVER" Language="zh_Hans_CN">
+			<Text>没有本地玩家（观察者）：仅显示种子。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_UNIT" Language="en_US">
+			<Text>Selected unit</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_UNIT" Language="zh_Hans_CN">
+			<Text>选中单位</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_NO_UNIT" Language="en_US">
+			<Text>No unit selected.</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_NO_UNIT" Language="zh_Hans_CN">
+			<Text>未选中单位。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_BORDER" Language="en_US">
+			<Text>Border growth onto a village (plot path)</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_BORDER" Language="zh_Hans_CN">
+			<Text>边界扩张覆盖村庄（地块触发）</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GP_NA" Language="en_US">
+			<Text>Great People timeline not available.</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GP_NA" Language="zh_Hans_CN">
+			<Text>伟人时间线不可用。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_NO_GAMEPLAY" Language="en_US">
+			<Text>Gameplay script not loaded: no seed.</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_NO_GAMEPLAY" Language="zh_Hans_CN">
+			<Text>游戏逻辑脚本未加载：无法读取种子。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SEED" Language="en_US">
+			<Text>Seed</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SEED" Language="zh_Hans_CN">
+			<Text>种子</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_TURN" Language="en_US">
+			<Text>Turn</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_TURN" Language="zh_Hans_CN">
+			<Text>回合</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_IMP_IMPROVEMENT_GOODY_HUT" Language="en_US">
+			<Text>tribal village</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_IMP_IMPROVEMENT_GOODY_HUT" Language="zh_Hans_CN">
+			<Text>部落村庄</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_IMP_IMPROVEMENT_METEOR_GOODY" Language="en_US">
+			<Text>meteor site</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_IMP_IMPROVEMENT_METEOR_GOODY" Language="zh_Hans_CN">
+			<Text>陨石</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_IMP_IMPROVEMENT_GOODY_BUILDER" Language="en_US">
+			<Text>builder village (HD)</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_IMP_IMPROVEMENT_GOODY_BUILDER" Language="zh_Hans_CN">
+			<Text>建造者村庄（HD）</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_GOODYHUT_CULTURE" Language="en_US">
+			<Text>Culture</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_GOODYHUT_CULTURE" Language="zh_Hans_CN">
+			<Text>文化</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_GOODYHUT_GOLD" Language="en_US">
+			<Text>Gold</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_GOODYHUT_GOLD" Language="zh_Hans_CN">
+			<Text>金币</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_GOODYHUT_FAITH" Language="en_US">
+			<Text>Faith</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_GOODYHUT_FAITH" Language="zh_Hans_CN">
+			<Text>信仰</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_GOODYHUT_MILITARY" Language="en_US">
+			<Text>Military</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_GOODYHUT_MILITARY" Language="zh_Hans_CN">
+			<Text>军事</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_GOODYHUT_SCIENCE" Language="en_US">
+			<Text>Science</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_GOODYHUT_SCIENCE" Language="zh_Hans_CN">
+			<Text>科技</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_GOODYHUT_SURVIVORS" Language="en_US">
+			<Text>Survivors</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_GOODYHUT_SURVIVORS" Language="zh_Hans_CN">
+			<Text>幸存者</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_GOODYHUT_DIPLOMACY" Language="en_US">
+			<Text>Diplomacy</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_GOODYHUT_DIPLOMACY" Language="zh_Hans_CN">
+			<Text>外交</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_METEOR_GOODIES" Language="en_US">
+			<Text>Meteor</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_METEOR_GOODIES" Language="zh_Hans_CN">
+			<Text>陨石</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_DUMMY_GOODY_BUILDIER" Language="en_US">
+			<Text>Builder (HD)</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GH_DUMMY_GOODY_BUILDIER" Language="zh_Hans_CN">
+			<Text>建造者（HD）</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_ONE_RELIC" Language="en_US">
+			<Text>1 relic</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_ONE_RELIC" Language="zh_Hans_CN">
+			<Text>1件遗物</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_TWO_CIVIC_BOOSTS" Language="en_US">
+			<Text>2 civic boosts</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_TWO_CIVIC_BOOSTS" Language="zh_Hans_CN">
+			<Text>2个市政鼓舞</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_ONE_CIVIC_BOOST" Language="en_US">
+			<Text>1 civic boost</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_ONE_CIVIC_BOOST" Language="zh_Hans_CN">
+			<Text>1个市政鼓舞</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_LARGE_GOLD" Language="en_US">
+			<Text>large gold</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_LARGE_GOLD" Language="zh_Hans_CN">
+			<Text>大量金币</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_MEDIUM_GOLD" Language="en_US">
+			<Text>medium gold</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_MEDIUM_GOLD" Language="zh_Hans_CN">
+			<Text>中量金币</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_SMALL_GOLD" Language="en_US">
+			<Text>small gold</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_SMALL_GOLD" Language="zh_Hans_CN">
+			<Text>少量金币</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_LARGE_FAITH" Language="en_US">
+			<Text>large faith</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_LARGE_FAITH" Language="zh_Hans_CN">
+			<Text>大量信仰</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_MEDIUM_FAITH" Language="en_US">
+			<Text>medium faith</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_MEDIUM_FAITH" Language="zh_Hans_CN">
+			<Text>中量信仰</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_SMALL_FAITH" Language="en_US">
+			<Text>small faith</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_SMALL_FAITH" Language="zh_Hans_CN">
+			<Text>少量信仰</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_GRANT_SCOUT" Language="en_US">
+			<Text>scout</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_GRANT_SCOUT" Language="zh_Hans_CN">
+			<Text>侦察兵</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_GRANT_UPGRADE" Language="en_US">
+			<Text>unit upgrade</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_GRANT_UPGRADE" Language="zh_Hans_CN">
+			<Text>单位升级</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_GRANT_EXPERIENCE" Language="en_US">
+			<Text>experience</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_GRANT_EXPERIENCE" Language="zh_Hans_CN">
+			<Text>经验</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_HEAL" Language="en_US">
+			<Text>heal</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_HEAL" Language="zh_Hans_CN">
+			<Text>治疗</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_RESOURCES" Language="en_US">
+			<Text>strategic resources</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_RESOURCES" Language="zh_Hans_CN">
+			<Text>战略资源</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_ONE_TECH" Language="en_US">
+			<Text>1 technology</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_ONE_TECH" Language="zh_Hans_CN">
+			<Text>1项科技</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_TWO_TECH_BOOSTS" Language="en_US">
+			<Text>2 tech boosts</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_TWO_TECH_BOOSTS" Language="zh_Hans_CN">
+			<Text>2个科技尤里卡</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_ONE_TECH_BOOST" Language="en_US">
+			<Text>1 tech boost</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_ONE_TECH_BOOST" Language="zh_Hans_CN">
+			<Text>1个科技尤里卡</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_ADD_POP" Language="en_US">
+			<Text>+1 population</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_ADD_POP" Language="zh_Hans_CN">
+			<Text>+1人口</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_GRANT_BUILDER" Language="en_US">
+			<Text>builder</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_GRANT_BUILDER" Language="zh_Hans_CN">
+			<Text>建造者</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_GRANT_TRADER" Language="en_US">
+			<Text>trader</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_GRANT_TRADER" Language="zh_Hans_CN">
+			<Text>商人</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_GRANT_SETTLER" Language="en_US">
+			<Text>settler</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_GRANT_SETTLER" Language="zh_Hans_CN">
+			<Text>开拓者</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_GOVERNOR_TITLE" Language="en_US">
+			<Text>governor title</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_GOVERNOR_TITLE" Language="zh_Hans_CN">
+			<Text>总督头衔</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_ENVOY" Language="en_US">
+			<Text>envoy</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_ENVOY" Language="zh_Hans_CN">
+			<Text>使者</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_FAVOR" Language="en_US">
+			<Text>diplomatic favor</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_GOODYHUT_FAVOR" Language="zh_Hans_CN">
+			<Text>外交支持</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_METEOR_GRANT_GOODIES" Language="en_US">
+			<Text>meteor goodies</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_METEOR_GRANT_GOODIES" Language="zh_Hans_CN">
+			<Text>陨石奖励</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_DUMMY_GRANT_BUILDER" Language="en_US">
+			<Text>builder (HD)</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_SUB_DUMMY_GRANT_BUILDER" Language="zh_Hans_CN">
+			<Text>建造者（HD）</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_HEADER" Language="en_US">
+			<Text>Choose the next great person</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_HEADER" Language="zh_Hans_CN">
+			<Text>选择下一位伟人</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_HINT" Language="en_US">
+			<Text>The successor is drawn at the moment the current great person is recruited or passes, so burn right before recruiting. Anything that consumes random numbers in between (moving units, popping villages, combat) invalidates the choice. Single-player only.</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_HINT" Language="zh_Hans_CN">
+			<Text>继任者在当前伟人被招募或过期的那一刻抽取，所以请在招募前一刻消耗。期间任何消耗随机数的操作（移动单位、踩村、战斗）都会使选择失效。仅限单人游戏。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_NOW" Language="en_US">
+			<Text>now</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_NOW" Language="zh_Hans_CN">
+			<Text>当前</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_UNREACHABLE" Language="en_US">
+			<Text>unreachable</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_UNREACHABLE" Language="zh_Hans_CN">
+			<Text>无法达到</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_NO_SUCCESSOR" Language="en_US">
+			<Text>no successor (cap reached or pool empty)</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_NO_SUCCESSOR" Language="zh_Hans_CN">
+			<Text>无继任者（已达上限或候选为空）</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_BURN_K" Language="en_US">
+			<Text>burn</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_BURN_K" Language="zh_Hans_CN">
+			<Text>消耗</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_NO_BURN" Language="en_US">
+			<Text>k = 0: this is already the successor, nothing will be burned.</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_NO_BURN" Language="zh_Hans_CN">
+			<Text>k = 0：此人已是继任者，不会消耗随机数。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_EFFECTS" Language="en_US">
+			<Text>Side effects (now -&gt; after burning k):</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_EFFECTS" Language="zh_Hans_CN">
+			<Text>副作用（当前 -&gt; 消耗 k 个之后）：</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_STALE" Language="en_US">
+			<Text>The seed changed since this plan was made: Confirm will recompute it first and burn nothing.</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_STALE" Language="zh_Hans_CN">
+			<Text>生成此方案后种子已变化：点击确认将先重新计算，不会消耗。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_REFRESHED" Language="en_US">
+			<Text>The seed or timeline changed before Confirm: nothing was burned, the plan was recomputed.</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_REFRESHED" Language="zh_Hans_CN">
+			<Text>确认前种子或时间线已变化：未消耗任何随机数，方案已重新计算。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_GONE" Language="en_US">
+			<Text>This choice is no longer possible (timeline or candidates changed).</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_GONE" Language="zh_Hans_CN">
+			<Text>此选择已不可行（时间线或候选已变化）。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_OUTDATED" Language="en_US">
+			<Text>The list was out of date: k recomputed from the current seed.</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_OUTDATED" Language="zh_Hans_CN">
+			<Text>列表已过期：k 已按当前种子重新计算。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_BURN_FAILED" Language="en_US">
+			<Text>Burn failed: gameplay script not available.</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_BURN_FAILED" Language="zh_Hans_CN">
+			<Text>消耗失败：游戏逻辑脚本不可用。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_DONE_OK" Language="en_US">
+			<Text>Done and verified. Successor now:</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_DONE_OK" Language="zh_Hans_CN">
+			<Text>已完成并验证。当前继任者：</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_DONE_FAIL" Language="en_US">
+			<Text>Verification FAILED. Successor now:</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_DONE_FAIL" Language="zh_Hans_CN">
+			<Text>验证失败。当前继任者：</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_CONFIRM" Language="en_US">
+			<Text>Confirm (burn)</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_CONFIRM" Language="zh_Hans_CN">
+			<Text>确认（消耗）</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_CONFIRM_TT" Language="en_US">
+			<Text>Consume exactly k game random numbers now (changes this game's random sequence)</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_CONFIRM_TT" Language="zh_Hans_CN">
+			<Text>立即消耗恰好 k 个游戏随机数（会改变本局随机数序列）</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_CANCEL" Language="en_US">
+			<Text>Cancel</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_CANCEL" Language="zh_Hans_CN">
+			<Text>取消</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_MODE_TT" Language="en_US">
+			<Text>Switch between the simple panel and the developer panel (seed, look-ahead tables, counters, log).</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_MODE_TT" Language="zh_Hans_CN">
+			<Text>在简洁面板与开发者面板（种子、前瞻表、计数、日志）之间切换。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_MODE_TO_DEV" Language="en_US">
+			<Text>Developer</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_MODE_TO_DEV" Language="zh_Hans_CN">
+			<Text>开发者面板</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_MODE_TO_USER" Language="en_US">
+			<Text>Simple</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_MODE_TO_USER" Language="zh_Hans_CN">
+			<Text>简洁面板</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_HINT_USER" Language="en_US">
+			<Text>Pick a successor, confirm, then recruit at once. Moving units, popping villages or fighting in between changes the result. Single-player only.</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_HINT_USER" Language="zh_Hans_CN">
+			<Text>选好继任者并确认后立刻招募。期间移动单位、踩村或战斗都会改变结果。仅限单人游戏。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_VILLAGE_USER_HINT" Language="en_US">
+			<Text>Select the unit that will enter the village. &quot;Burn 1&quot; rerolls the reward (it also changes the great-person successors). Random numbers used on the way there change the result.</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_VILLAGE_USER_HINT" Language="zh_Hans_CN">
+			<Text>选中要去踩村的单位。点“消耗1个”可换一个奖励（同时会改变伟人继任者）。路上若消耗了随机数，结果会变。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_VILLAGE_USER_NONE" Language="en_US">
+			<Text>Select a unit to see its village reward.</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_VILLAGE_USER_NONE" Language="zh_Hans_CN">
+			<Text>选中一个单位以查看它踩村的奖励。</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_VILLAGE_USER_NEXT" Language="en_US">
+			<Text>reward</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_VILLAGE_USER_NEXT" Language="zh_Hans_CN">
+			<Text>奖励</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_COST" Language="en_US">
+			<Text>burn</Text>
+		</Row>
+		<Row Tag="LOC_RNGPEEK_GPT_COST" Language="zh_Hans_CN">
+			<Text>消耗</Text>
+		</Row>
+	</LocalizedText>
+</GameData>

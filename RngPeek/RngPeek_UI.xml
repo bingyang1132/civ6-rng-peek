@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- RngPeek panel.  Control types, styles and textures are copied from shipped/installed UI:
+     GridButton Style="ButtonControl" (Civ6_Styles.xml:515), Button Style="CloseButtonSmall" (Civ6_Styles.xml:1166),
+     Grid Texture="Controls_DropdownPanel" (Civ6_Styles.xml:311), ScrollPanel Style="ScrollPanelWithRightBar"
+     (DiplomacyActionView.xml:141), Label styles FontNormal12/FontNormal14/FontFlair14 (TopPanel.xml, Civ6_Styles.xml). -->
+<Context Name="RngPeek_UI">
+
+  <!-- Launcher.  Re-parented into /InGame/TopPanel/RightContents at LoadScreenClose (like OverflowBugFix);
+       if that control is missing it is moved by Lua to a free-floating spot below the top bar.
+       No Offset here: inside the top-bar stack an offset pushes the button outside its parent, where it
+       is drawn but cannot be clicked. -->
+  <GridButton ID="LauncherButton" Anchor="C,C" Size="44,24" Style="ButtonControl" String="RNG" ToolTip="LOC_RNGPEEK_LAUNCHER_TT" />
+
+  <Container ID="PanelRoot" Anchor="L,T" Offset="60,90" Size="560,720" Hidden="1">
+    <Grid ID="PanelBack" Anchor="L,T" Size="parent,parent" Texture="Controls_DropdownPanel" SliceCorner="10,10" SliceTextureSize="22,22" ConsumeMouse="1" />
+
+    <Stack ID="HeaderStack" Anchor="L,T" Offset="12,10" StackGrowth="Right" Padding="4">
+      <Label ID="TitleLabel" Anchor="L,C" Style="FontFlair14" String="LOC_RNGPEEK_TITLE" />
+      <GridButton ID="RefreshButton" Size="80,22" Style="ButtonControl" String="LOC_RNGPEEK_REFRESH" />
+      <GridButton ID="MoveLeftButton" Size="24,22" Style="ButtonControl" String="&lt;" ToolTip="LOC_RNGPEEK_MOVE_TT" />
+      <GridButton ID="MoveUpButton" Size="24,22" Style="ButtonControl" String="^" ToolTip="LOC_RNGPEEK_MOVE_TT" />
+      <GridButton ID="MoveDownButton" Size="24,22" Style="ButtonControl" String="v" ToolTip="LOC_RNGPEEK_MOVE_TT" />
+      <GridButton ID="MoveRightButton" Size="24,22" Style="ButtonControl" String="&gt;" ToolTip="LOC_RNGPEEK_MOVE_TT" />
+    </Stack>
+    <Button ID="CloseButton" Anchor="R,T" Offset="6,6" Style="CloseButtonSmall" />
+
+    <Label ID="SeedLabel" Anchor="L,T" Offset="12,38" Style="FontNormal14" String="" />
+
+    <ScrollPanel ID="BodyScroll" Anchor="L,T" Offset="10,62" Size="parent-34,parent-98" Vertical="1" AutoScrollBar="1" Style="ScrollPanelWithRightBar">
+      <Stack ID="BodyStack" Anchor="L,T" StackGrowth="Bottom" Padding="6">
+
+        <!-- choose the next great person: one row per class (GPTargetRowInstance), then the confirmation area -->
+        <Label ID="GPTargetHeader" Style="FontFlair14" String="LOC_RNGPEEK_GPT_HEADER" />
+        <Label ID="GPTargetHint" Style="FontNormal12" WrapWidth="500" String="LOC_RNGPEEK_GPT_HINT" />
+        <Stack ID="GPTargetStack" StackGrowth="Bottom" Padding="2" />
+        <Label ID="GPTargetStatus" Style="FontNormal12" WrapWidth="500" String="" />
+        <Stack ID="GPConfirmStack" StackGrowth="Bottom" Padding="4" Hidden="1">
+          <Label ID="GPConfirmText" Style="FontNormal12" WrapWidth="500" String="" />
+          <Stack ID="GPConfirmButtons" StackGrowth="Right" Padding="8">
+            <GridButton ID="GPConfirmButton" Size="130,22" Style="ButtonControl" String="LOC_RNGPEEK_GPT_CONFIRM" ToolTip="LOC_RNGPEEK_GPT_CONFIRM_TT" />
+            <GridButton ID="GPCancelButton" Size="130,22" Style="ButtonControl" String="LOC_RNGPEEK_GPT_CANCEL" />
+          </Stack>
+        </Stack>
+
+        <Label ID="GPHeader" Style="FontFlair14" String="LOC_RNGPEEK_GP" />
+        <Label ID="GPText" Style="FontNormal12" WrapWidth="500" String="" />
+
+        <Label ID="VillageHeader" Style="FontFlair14" String="LOC_RNGPEEK_VILLAGE" />
+        <Label ID="VillageText" Style="FontNormal12" WrapWidth="500" String="" />
+
+        <Label ID="VillageUserHint" Style="FontNormal12" WrapWidth="500" String="LOC_RNGPEEK_VILLAGE_USER_HINT" />
+        <Label ID="BurnHeader" Style="FontFlair14" String="LOC_RNGPEEK_BURN" />
+        <Stack ID="BurnStack" StackGrowth="Right" Padding="4">
+          <GridButton ID="BurnOneButton" Size="80,22" Style="ButtonControl" String="LOC_RNGPEEK_BURN1" ToolTip="LOC_RNGPEEK_BURN_TT" />
+          <GridButton ID="BurnKMinusButton" Size="24,22" Style="ButtonControl" String="-" />
+          <Label ID="BurnKLabel" Anchor="L,C" Style="FontNormal14" String="1" />
+          <GridButton ID="BurnKPlusButton" Size="24,22" Style="ButtonControl" String="+" />
+          <GridButton ID="BurnKButton" Size="110,22" Style="ButtonControl" String="LOC_RNGPEEK_BURNK" ToolTip="LOC_RNGPEEK_BURN_TT" />
+        </Stack>
+
+        <Label ID="CountsHeader" Style="FontFlair14" String="LOC_RNGPEEK_COUNTS" />
+        <Label ID="CountsHint" Style="FontNormal12" WrapWidth="500" String="LOC_RNGPEEK_COUNTS_HINT" />
+        <Stack ID="CountsStack" StackGrowth="Bottom" Padding="2" />
+
+        <Label ID="SettingsHeader" Style="FontFlair14" String="LOC_RNGPEEK_SETTINGS" />
+        <Stack ID="SettingsStack" StackGrowth="Right" Padding="4">
+          <GridButton ID="OrderButton" Size="170,22" Style="ButtonControl" String="order" ToolTip="LOC_RNGPEEK_ORDER_TT" />
+          <Label ID="LookaheadTitle" Anchor="L,C" Style="FontNormal12" String="LOC_RNGPEEK_LOOKAHEAD" />
+          <GridButton ID="NMinusButton" Size="24,22" Style="ButtonControl" String="-" />
+          <Label ID="NLabel" Anchor="L,C" Style="FontNormal14" String="12" />
+          <GridButton ID="NPlusButton" Size="24,22" Style="ButtonControl" String="+" />
+        </Stack>
+
+        <Label ID="LogHeader" Style="FontFlair14" String="LOC_RNGPEEK_LOG" />
+        <Label ID="LogText" Style="FontNormal12" WrapWidth="500" String="" />
+      </Stack>
+    </ScrollPanel>
+
+    <!-- dock the panel on the other side of the screen -->
+    <!-- user panel (default) / developer panel (everything) -->
+    <GridButton ID="ModeButton" Anchor="R,B" Offset="12,8" Size="110,22" Style="ButtonControl" String="" ToolTip="LOC_RNGPEEK_MODE_TT" />
+    <GridButton ID="SideButton" Anchor="C,B" Offset="0,8" Size="64,22" Style="ButtonControl" String="&gt;&gt;" ToolTip="LOC_RNGPEEK_SIDE_TT" />
+  </Container>
+
+  <Instance Name="CountRowInstance">
+    <Container ID="Root" Size="500,24">
+      <Label ID="CountName" Anchor="L,C" Offset="4,0" Style="FontNormal12" String="" />
+      <GridButton ID="CountMinus" Anchor="L,C" Offset="300,0" Size="24,22" Style="ButtonControl" String="-" />
+      <Label ID="CountValue" Anchor="L,C" Offset="334,0" Style="FontNormal14" String="0" />
+      <GridButton ID="CountPlus" Anchor="L,C" Offset="370,0" Size="24,22" Style="ButtonControl" String="+" />
+    </Container>
+  </Instance>
+
+  <!-- One great-person class with a pull-down of successor candidates.  The PullDown element is copied from the
+       shipped Base\Assets\UI\FrontEnd\AdvancedSetup.xml:519 (PullDownParameterInstance: Style="PullDownBlue"
+       Size="300,24" inside an Instance); AutoFlip="1" as in FrontEnd\CreditsScreen.xml:8 so the list opens upward
+       near the bottom of the panel, ScrollThreshold as in FrontEnd\LoadGameMenu.xml:49.  The entries use the
+       style's own InstanceData "InstanceOne" (Civ6_Styles.xml:1033). -->
+  <Instance Name="GPTargetRowInstance">
+    <Container ID="Root" Size="500,26">
+      <Label ID="GPTClassLabel" Anchor="L,C" Offset="4,0" Style="FontNormal12" String="" />
+      <PullDown ID="GPTargetPull" Anchor="L,C" Offset="190,0" Style="PullDownBlue" Size="300,24" AutoFlip="1" ScrollThreshold="300" />
+    </Container>
+  </Instance>
+</Context>
