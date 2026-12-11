@@ -1,6 +1,6 @@
 # RngPeek：文明6 伟人与村庄随机数预览
 
-[English below](#english) · [Steam 创意工坊 / Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854167610)
+[English below](#english) · [Steam 创意工坊 / Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854175291)
 
 ![面板截图](preview.png)
 
@@ -30,7 +30,7 @@
 
 ## 安装
 
-在[创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3854167610)订阅，或手动安装：
+在[创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3854175291)订阅，或手动安装：
 
 把 `RngPeek` 文件夹复制到 `文档\My Games\Sid Meier's Civilization VI\Mods\`。
 
