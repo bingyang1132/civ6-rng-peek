@@ -1,6 +1,6 @@
 # RngPeek：文明6 伟人与村庄随机数预览
 
-[English below](#english)
+[English below](#english) · [Steam 创意工坊 / Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854167610)
 
 ![面板截图](preview.png)
 
@@ -28,7 +28,9 @@
 - 村庄预测是“此刻踩下去”的结果；单位走过去的路上如果用掉了随机数，结果会不同。
 - 消耗随机数会改变之后所有随机事件（包括战斗结果）。
 
-## 手动安装
+## 安装
+
+在[创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3854167610)订阅，或手动安装：
 
 把 `RngPeek` 文件夹复制到 `文档\My Games\Sid Meier's Civilization VI\Mods\`。
 
