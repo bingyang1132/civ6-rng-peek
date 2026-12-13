@@ -13,7 +13,7 @@
 RngPeekCore = RngPeekCore or {}
 local C = RngPeekCore
 
-C.VERSION = "1.0.0"
+C.VERSION = "1.1.0"
 local TWO16 = 65536
 local TWO31 = 2147483648
 local TWO32 = 4294967296

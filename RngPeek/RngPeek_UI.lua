@@ -1114,6 +1114,42 @@ local function LightSnapshot(reason)
   if not ok then print("RNGPEEK|error=light|err=" .. string.gsub(tostring(err), "[|\r\n]", " ")) end
 end
 
+-- ---------------------------------------------------------------------------
+-- dormant while the panel is hidden
+-- Nothing the player sees depends on per-event work while the panel is hidden: opening it rebuilds everything from
+-- live state (FullRefresh("open")).  So with the panel hidden every event handler returns at once: no state build,
+-- no snapshot, no seed trace, no validation.  This matters most during AI turns, when UnitMoved,
+-- GameCoreEventPublishComplete and GreatPeoplePointsChanged (fired for every player's change) arrive in the hundreds.
+-- Behaviour with the panel shown is unchanged.  On the next open the validation state gathered before is dropped
+-- (it would be compared against stale snapshots) and the gameplay event queue is emptied without validating.
+-- ---------------------------------------------------------------------------
+local m_dormant = false       -- true once an event was skipped while the panel was hidden
+
+local function Awake()
+  if IsPanelVisible() then return true end
+  m_dormant = true
+  return false
+end
+
+local function WakeUp()
+  if not m_dormant then return end
+  m_dormant = false
+  local q = GP_Call("PopEvents")
+  local dropped = 0
+  for _, ev in ipairs(q or {}) do
+    if ev.kind == "burn" then
+      table.insert(m_log, 1, string.format("T%s %s %d", tostring(ev.turn), L("LOC_RNGPEEK_BURNED", "burned"), ev.n or 0))
+      while #m_log > MAX_LOG do table.remove(m_log) end
+    else
+      dropped = dropped + 1
+    end
+  end
+  m_snapshots = {}
+  m_prevTL = nil
+  m_traceSeed = nil
+  print("RNGPEEK|ev=wake|dropped_events=" .. dropped)
+end
+
 
 -- ---------------------------------------------------------------------------
 -- buttons
@@ -1128,7 +1164,10 @@ local function TogglePanel()
   local ctxHidden = Try("ContextPtr:IsHidden", function() return ContextPtr:IsHidden() end)
   if ctxHidden then Try("ContextPtr:SetHide", function() ContextPtr:SetHide(false) end) end
   print("RNGPEEK|ev=toggle|panel_was_hidden=" .. tostring(hidden) .. "|ctx_was_hidden=" .. tostring(ctxHidden))
-  if hidden then FullRefresh("open") end
+  if hidden then
+    WakeUp()
+    FullRefresh("open")
+  end
 end
 
 local function DoBurn(k)
@@ -1222,38 +1261,57 @@ local function OnLoadScreenClose()
   FullRefresh("loadscreen")
 end
 
+-- every handler below returns at once while the panel is hidden (see "dormant while the panel is hidden")
 local function OnUnitSelectionChanged(playerID, unitID, hexI, hexJ, hexK, bSelected, bEditable)
+  if not Awake() then return end
   FullRefresh("select")
 end
 
 local function OnUnitMoveComplete(playerID, unitID, x, y)
+  if not Awake() then return end
   if playerID == LocalPlayerID() then FullRefresh("movecomplete") else LightSnapshot("movecomplete_other") end
 end
 
 local function OnUnitMoved(playerID, unitID, x, y)
+  if not Awake() then return end
   LightSnapshot("moved")
 end
 
 local function OnLocalPlayerTurnBegin()
+  if not Awake() then return end
   m_inTurnBegin = true
   FullRefresh("turnbegin")
   m_inTurnBegin = false
 end
 
 local function OnGreatPeopleChanged()
+  if not Awake() then return end
   FullRefresh("gp")
 end
 
 local function OnGoodyHutRewardUI()
+  if not Awake() then return end
   LightSnapshot("goody_ui")      -- drains the queue filled by the gameplay handler
 end
 
 local function OnPublishComplete()
+  if not Awake() then return end
   LightSnapshot("publish")
 end
 
 local function OnImprovementRemoved()
+  if not Awake() then return end
   LightSnapshot("imp_removed")
+end
+
+local function OnLocalPlayerChanged()
+  if not Awake() then return end
+  FullRefresh("localplayer")
+end
+
+local function OnUnitAddedToMap()
+  if not Awake() then return end
+  LightSnapshot("unitadded")
 end
 
 local function AddEvent(name, fn)
@@ -1275,10 +1333,10 @@ local function Initialize()
   AddEvent("UnitMoveComplete", OnUnitMoveComplete)
   AddEvent("UnitMoved", OnUnitMoved)
   AddEvent("LocalPlayerTurnBegin", OnLocalPlayerTurnBegin)
-  AddEvent("LocalPlayerChanged", function() FullRefresh("localplayer") end)
+  AddEvent("LocalPlayerChanged", OnLocalPlayerChanged)
   AddEvent("GreatPeoplePointsChanged", OnGreatPeopleChanged)
   AddEvent("UnitGreatPersonActivated", OnGreatPeopleChanged)
-  AddEvent("UnitAddedToMap", function() LightSnapshot("unitadded") end)
+  AddEvent("UnitAddedToMap", OnUnitAddedToMap)
   AddEvent("ImprovementRemovedFromMap", OnImprovementRemoved)
   AddEvent("GoodyHutReward", OnGoodyHutRewardUI)
   AddEvent("GameCoreEventPublishComplete", OnPublishComplete)
@@ -1291,4 +1349,4 @@ Initialize()
 RngPeekUI_Test = { FullRefresh = FullRefresh, LightSnapshot = LightSnapshot, Snapshots = function() return m_snapshots end,
                    Log = function() return m_log end, Cfg = function() return m_cfg end, Cache = function() return m_cache end,
                    GPTRows = function() return m_gptRows end, GPTPlan = function() return m_gptPlan end,
-                   GPTStatus = function() return m_gptStatus end }
+                   GPTStatus = function() return m_gptStatus end, Dormant = function() return m_dormant end }

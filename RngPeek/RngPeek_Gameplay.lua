@@ -216,7 +216,7 @@ end
 -- ---------------------------------------------------------------------------
 ExposedMembers.RngPeek = ExposedMembers.RngPeek or {}
 local X = ExposedMembers.RngPeek
-X.Version = "1.0.0"
+X.Version = "1.1.0"
 X.GetSeed = GetSeed
 X.GetTurn = GetTurn
 X.Burn = Burn

@@ -2,7 +2,7 @@
 <!-- RngPeek: shows the next goody-hut reward and the next Great Person per class predicted from the game RNG seed.
      Structure follows the installed OverflowBugFix (InGameActions, ImportFiles for included Lua) and the user's
      Button mod (gameplay script + UI context bridged by ExposedMembers).  No database changes besides text. -->
-<Mod id="9eeaac4a-f350-4f4a-ade5-b28819bcfdf8" version="1">
+<Mod id="9eeaac4a-f350-4f4a-ade5-b28819bcfdf8" version="2">
   <Properties>
     <Name>LOC_RNGPEEK_MOD_NAME</Name>
     <Description>LOC_RNGPEEK_MOD_DESCRIPTION</Description>
